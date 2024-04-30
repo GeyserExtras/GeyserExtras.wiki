@@ -1,3 +1,5 @@
 Welcome to the GeyserExtras wiki!
 
-# wip
+# Spigot / Paper Setup
+
+# Velocity Setup
