@@ -1,0 +1,4 @@
+# Glyphs
+The GeyserExtrasPack uses the glyphs `\uF800` - `\uF8FF`, so if you are making a custom bedrock resource pack for your server with this plugin, overriding `glyph_F8.png` will cause issues with the cooldown unless you are purposely modifying the cooldown texture.
+# Titles and Subtitles
+The GeyserExtrasPack makes both the title and subtitle smaller than normal to ensure correct sizing for the crosshair cooldown under `ui_screen.json`. The pack also removes the shadow of the subtitle to make the crosshair cooldown as accurate as possible. The pack currently does not only remove the shadow / change the sizing only when the cooldown is being shown, but is planned. However jsonui is very complex and also being deprecated soon, so this wont be done anytime soon.
