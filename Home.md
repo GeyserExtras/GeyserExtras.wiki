@@ -1,6 +1,6 @@
 Welcome to the GeyserExtras wiki!
 
-# Spigot / Paper Setup
+# Spigot / Paper / Purpur Setup
 ## Prerequisites
 - Geyser-Spigot
 - Floodgate (optional)
