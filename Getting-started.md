@@ -1,5 +1,3 @@
-Welcome to the GeyserExtras wiki!
-
 # Spigot / Paper / Purpur Setup
 ## Prerequisites
 - Geyser-Spigot
