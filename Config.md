@@ -13,12 +13,13 @@ Enable the custom cooldown.
 #### Default: `false`
 Forces block placements to not be hold-bridgable/scaffold-bridgeable.
 
+
+# Utilities
+
 ## `enable-block-ghosting-fix`
 #### Values: `true` | `false`
 #### Default: `false`
 Updates the block at the player's line of sight every tick to remove ghost blocks.
-
-# Utilities
 
 ## `auto-reconnect`
 #### Values: `true` | `false`
