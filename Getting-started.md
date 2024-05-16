@@ -14,4 +14,4 @@ under the `plugins/` folder
 3. Done! The plugin should now work.
 
 # Proxy Setup
-WIP
+Will be updated soon
